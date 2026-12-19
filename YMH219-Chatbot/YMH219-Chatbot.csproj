@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>YMH219_Chatbot</RootNamespace>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>1.0.0</Version>
+    <Product>YMH219 Chatbot</Product>
+  </PropertyGroup>
+
+  <!--
+    Ek NuGet paketi gerekmez: HttpClient ve System.Text.Json .NET 10 ile, API anahtarını şifrelemek için
+    kullanılan ProtectedData (DPAPI) ise Windows Masaüstü çerçevesiyle (Microsoft.WindowsDesktop.App) gelir.
+  -->
+
+</Project>
